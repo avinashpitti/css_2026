@@ -1,18 +1,14 @@
-h1{
-    color: blue;
+*{
+    box-sizing: border-box;
 }
 
-p{
-    font-size: 18px;
-}
+.card{
+    width: 30%;
+    padding: 20px;
+    border: 3px solid black;
+    margin: 10px;
+    background-color: lightyellow;
+    display: inline-block;
+    vertical-align: top;
 
-/* In css, element selector has the low priority,then class 
-and Id has the highest priority */
-
-#title{
-    color: rebeccapurple;
-}
-
-.info{
-    font-size: 40px;
 }
