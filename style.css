@@ -1,14 +1,10 @@
-*{
-    box-sizing: border-box;
+p{
+    font-size: 19px;
+    color: red;
+
+    text-align: center;
+    border: 2px solid green;
+    
+    background-color: yellow;
 }
 
-.card{
-    width: 30%;
-    padding: 20px;
-    border: 3px solid black;
-    margin: 10px;
-    background-color: lightyellow;
-    display: inline-block;
-    vertical-align: top;
-
-}
